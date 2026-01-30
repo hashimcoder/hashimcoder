@@ -33,8 +33,8 @@ I enjoy working across the stack: building fast frontend experiences with React/
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=hashimcoder&layout=compact&theme=radical)
 
 ## 📂 Featured Projects
-- [project-frontend](https://github.com/hashimcoder/project-frontend) — Next.js + React frontend example (replace with your repo)
-- [project-api](https://github.com/hashimcoder/project-api) — ASP.NET Core REST API (replace with your repo)
+- [project-frontend] https://github.com/tauqeer01/school-lms-frontend.git  — Next.js + React frontend example (replace with your repo)
+- [project-api] https://github.com/tauqeer01/school-lms-backend.git — ASP.NET Core REST API (replace with your repo)
 - [fullstack-starter](https://github.com/hashimcoder/fullstack-starter) — Fullstack boilerplate (replace with your repo)
 
 ## 💬 Connect
